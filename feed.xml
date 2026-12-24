@@ -6,13 +6,53 @@
         <link>https://robstenders.nl/podcast/9/index</link>
         <language>nl-nl</language>
         <itunes:author>Rob Stenders</itunes:author>
-        <lastBuildDate>Tue, 15 Dec 2026 22:55:14 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 10:07:23 GMT</lastBuildDate>
         <itunes:image href="https://pbs.twimg.com/profile_images/646042764493373441/q3Cw3a5y.png"/>
         <image>
             <url>https://pbs.twimg.com/profile_images/646042764493373441/q3Cw3a5y.png</url>
             <title>De Bonanza</title>
             <link>https://robstenders.nl/podcast/9/index</link>
         </image>
+        <item>
+            <title>Woensdag 23 december 2026 - De Bonanza</title>
+            <description>Woensdag 23 december 2026 - De Bonanza</description>
+            <enclosure url="https://podcasts.robstenders.nl/podcasts/bonanza/2026-12-23_(13-15)-bonanza.mp3" type="audio/mpeg" length="0"/>
+            <guid isPermaLink="true">https://podcasts.robstenders.nl/podcasts/bonanza/2026-12-23_(13-15)-bonanza.mp3</guid>
+            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+            <itunes:duration>00:00:00</itunes:duration>
+        </item>
+        <item>
+            <title>Dinsdag 22 december 2026 - De Bonanza</title>
+            <description>Dinsdag 22 december 2026 - De Bonanza</description>
+            <enclosure url="https://podcasts.robstenders.nl/podcasts/bonanza/2026-12-22_(13-15)-bonanza.mp3" type="audio/mpeg" length="0"/>
+            <guid isPermaLink="true">https://podcasts.robstenders.nl/podcasts/bonanza/2026-12-22_(13-15)-bonanza.mp3</guid>
+            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+            <itunes:duration>00:00:00</itunes:duration>
+        </item>
+        <item>
+            <title>Maandag 21 december 2026 - De Bonanza</title>
+            <description>Maandag 21 december 2026 - De Bonanza</description>
+            <enclosure url="https://podcasts.robstenders.nl/podcasts/bonanza/2026-12-21_(13-15)-bonanza.mp3" type="audio/mpeg" length="0"/>
+            <guid isPermaLink="true">https://podcasts.robstenders.nl/podcasts/bonanza/2026-12-21_(13-15)-bonanza.mp3</guid>
+            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+            <itunes:duration>00:00:00</itunes:duration>
+        </item>
+        <item>
+            <title>Donderdag 17 december 2026 - De Bonanza</title>
+            <description>Donderdag 17 december 2026 - De Bonanza</description>
+            <enclosure url="https://podcasts.robstenders.nl/podcasts/bonanza/2026-12-17_(13-15)-bonanza.mp3" type="audio/mpeg" length="0"/>
+            <guid isPermaLink="true">https://podcasts.robstenders.nl/podcasts/bonanza/2026-12-17_(13-15)-bonanza.mp3</guid>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+            <itunes:duration>00:00:00</itunes:duration>
+        </item>
+        <item>
+            <title>Woensdag 16 december 2026 - De Bonanza</title>
+            <description>Woensdag 16 december 2026 - De Bonanza</description>
+            <enclosure url="https://podcasts.robstenders.nl/podcasts/bonanza/2026-12-16_(13-15)-bonanza.mp3" type="audio/mpeg" length="0"/>
+            <guid isPermaLink="true">https://podcasts.robstenders.nl/podcasts/bonanza/2026-12-16_(13-15)-bonanza.mp3</guid>
+            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+            <itunes:duration>00:00:00</itunes:duration>
+        </item>
         <item>
             <title>Dinsdag 15 december 2026 - De Bonanza</title>
             <description>Dinsdag 15 december 2026 - De Bonanza</description>
